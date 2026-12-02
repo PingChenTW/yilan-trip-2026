@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 歲末家族慢遊｜新竹・宜蘭・太平山 五天四夜</title>
+  <meta name="description" content="12/19—12/23 兄弟陪爸媽輕鬆走・平地美人湯 × 高山森林溫泉五天四夜家族旅遊行程" />
+
+  <!-- Google Fonts: Noto Serif TC & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#2D4F3E',
+              light: '#3E6B55',
+              dark: '#1E372B',
+              soft: '#EBF2EE',
+            },
+            onsen: {
+              DEFAULT: '#F8F6F1',
+              card: '#FFFFFF',
+              border: '#E6E0D4',
+              muted: '#EDE9DF',
+            },
+            amberwarm: {
+              DEFAULT: '#C87D4B',
+              light: '#DF9B6D',
+              soft: '#FDF3EC',
+              dark: '#A35E31',
+            },
+          },
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+            serif: ['"Noto Serif TC"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* 基礎字體大小變數，供長輩友善切換 */
+    html {
+      font-size: 16px;
+      scroll-padding-top: 5.5rem;
+    }
+    html.font-lg {
+      font-size: 18px;
+    }
+    html.font-xl {
+      font-size: 20px;
+    }
+
+    /* 隱藏手機橫向導覽列捲軸 */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* 柔和紙張感背景 */
+    body {
+      background-color: #F8F6F1;
+      color: #2B2D2A;
+    }
+
+    /* 導覽列啟動狀態 */
+    .nav-link.active {
+      background-color: #2D4F3E;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    /* 勾選清單完成樣式 */
+    .checklist-item input:checked + span {
+      text-decoration: line-through;
+      color: #8C928D;
+    }
+
+    /* 卡片柔和陰影 */
+    .soft-card {
+      box-shadow: 0 4px 20px -4px rgba(45, 79, 62, 0.08);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-forest/20 selection:text-forest-dark">
+
+  <!-- 頂部固定導覽列 -->
+  <header class="sticky top-0 z-50 bg-onsen/95 backdrop-blur-md border-b border-onsen-border shadow-sm">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6">
+      <!-- 上排：標題與字體切換 -->
+      <div class="flex items-center justify-between py-2.5 border-b border-onsen-border/60 gap-2">
+        <a href="#top" class="flex items-center gap-2 text-forest font-serif font-bold text-base sm:text-lg tracking-wide shrink-0">
+          <span class="w-8 h-8 rounded-full bg-forest text-white flex items-center justify-center shadow-sm">
+            <i data-lucide="trees" class="w-4 h-4"></i>
+          </span>
+          <span>2026 家族慢遊</span>
+        </a>
+
+        <!-- 字體大小切換（給爸媽的貼心設計） -->
+        <div class="flex items-center gap-1 bg-onsen-muted p-1 rounded-full border border-onsen-border" role="group" aria-label="字體大小切換">
+          <span class="hidden sm:inline text-xs text-forest/80 font-medium px-2">字體：</span>
+          <button type="button" onclick="setFontSize('base')" id="btn-font-base" class="font-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all bg-forest text-white">標準</button>
+          <button type="button" onclick="setFontSize('lg')" id="btn-font-lg" class="font-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all text-forest hover:bg-white/70">大字</button>
+          <button type="button" onclick="setFontSize('xl')" id="btn-font-xl" class="font-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all text-forest hover:bg-white/70">特大</button>
+        </div>
+      </div>
+
+      <!-- 下排：快速跳轉導覽（手機可橫向滑動） -->
+      <nav class="flex items-center gap-1.5 py-2 overflow-x-auto no-scrollbar" aria-label="行程導覽">
+        <a href="#overview" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">行程總覽</a>
+        <a href="#day1" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">Day 1 新竹</a>
+        <a href="#day2" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">Day 2 聚會→宜蘭</a>
+        <a href="#day3" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">Day 3 宜蘭泡湯</a>
+        <a href="#day4" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">Day 4 太平山</a>
+        <a href="#day5" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-forest/90 hover:bg-forest-soft transition-colors">Day 5 翠峰湖→回家</a>
+        <a href="#checklist" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-sm text-amberwarm-dark font-medium hover:bg-amberwarm-soft transition-colors flex items-center gap-1">
+          <i data-lucide="check-square" class="w-3.5 h-3.5"></i>行前清單
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero 區塊 -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-br from-forest-dark via-forest to-[#3B624E] text-white">
+    <!-- 裝飾性光暈 -->
+    <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-amberwarm/20 blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-white/10 blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 text-sm mb-5">
+        <i data-lucide="calendar-heart" class="w-4 h-4 text-amberwarm-light"></i>
+        <span>2026 年 12 月 19 日（六）— 12 月 23 日（三）</span>
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight tracking-wide mb-4">
+        2026 歲末家族慢遊<br class="sm:hidden" />
+        <span class="text-amberwarm-light">新竹・宜蘭・太平山</span> 五天四夜
+      </h1>
+
+      <p class="text-base sm:text-lg text-white/90 max-w-2xl leading-relaxed mb-7">
+        兄弟陪爸媽輕鬆走・平地美人湯 × 高山森林溫泉。<br />
+        從新竹湖畔暖身、感恩聚會敘舊，一路漫遊宜蘭美人湯，再深入雲霧繚繞的太平山與翠峰湖，把最溫柔的步調留給家人。
+      </p>
+
+      <!-- 重點摘要徽章 -->
+      <div class="flex flex-wrap gap-2.5">
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 border border-white/20 text-sm font-medium">
+          <i data-lucide="sun" class="w-4 h-4 text-amberwarm-light"></i> 5 天 4 夜慢旅
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 border border-white/20 text-sm font-medium">
+          <i data-lucide="waves" class="w-4 h-4 text-amberwarm-light"></i> 雙溫泉體驗（宜蘭美人湯＋鳩之澤）
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/15 border border-white/20 text-sm font-medium">
+          <i data-lucide="heart-handshake" class="w-4 h-4 text-amberwarm-light"></i> 長輩省力動線
+        </span>
+        <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amberwarm/90 text-white text-sm font-medium shadow-sm">
+          <i data-lucide="train-front" class="w-4 h-4"></i> 已避開 12/22 蹦蹦車保養日
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主要內容容器 -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-14">
+
+    <!-- 行程總覽區塊 -->
+    <section id="overview" class="scroll-mt-24">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="w-10 h-10 rounded-2xl bg-forest text-white flex items-center justify-center shadow-sm">
+          <i data-lucide="map" class="w-5 h-5"></i>
+        </span>
+        <div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest">五天四夜行程總覽</h2>
+          <p class="text-sm text-stone-600">點擊各天卡片即可快速跳轉至詳細介紹</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+        <!-- Day 1 Card -->
+        <a href="#day1" class="group bg-white rounded-2xl p-4 border border-onsen-border soft-card hover:border-forest transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-forest-soft text-forest">Day 1</span>
+              <span class="text-xs text-stone-500 font-medium">12/19（六）</span>
+            </div>
+            <h3 class="font-serif font-bold text-forest-dark group-hover:text-amberwarm transition-colors mb-1.5">新竹暖身入住</h3>
+            <p class="text-sm text-stone-600 leading-relaxed">青草湖夕陽散步、醉月樓中式晚餐輕鬆開場。</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-onsen-border/70 flex items-center gap-1.5 text-xs text-forest font-medium">
+            <i data-lucide="bed-double" class="w-3.5 h-3.5 text-amberwarm"></i>
+            <span>新竹煙波湖濱館</span>
+          </div>
+        </a>
+
+        <!-- Day 2 Card -->
+        <a href="#day2" class="group bg-white rounded-2xl p-4 border border-onsen-border soft-card hover:border-forest transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-forest-soft text-forest">Day 2</span>
+              <span class="text-xs text-stone-500 font-medium">12/20（日）</span>
+            </div>
+            <h3 class="font-serif font-bold text-forest-dark group-hover:text-amberwarm transition-colors mb-1.5">感恩聚會→宜蘭</h3>
+            <p class="text-sm text-stone-600 leading-relaxed">明湖會所年終聚會，14:00 出發宜蘭輕鬆入住。</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-onsen-border/70 flex items-center gap-1.5 text-xs text-forest font-medium">
+            <i data-lucide="bed-double" class="w-3.5 h-3.5 text-amberwarm"></i>
+            <span>煙波大飯店 宜蘭館</span>
+          </div>
+        </a>
+
+        <!-- Day 3 Card -->
+        <a href="#day3" class="group bg-white rounded-2xl p-4 border border-onsen-border soft-card hover:border-forest transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amberwarm-soft text-amberwarm-dark">Day 3・泡湯日</span>
+              <span class="text-xs text-stone-500 font-medium">12/21（一）</span>
+            </div>
+            <h3 class="font-serif font-bold text-forest-dark group-hover:text-amberwarm transition-colors mb-1.5">宜蘭慢遊美人湯</h3>
+            <p class="text-sm text-stone-600 leading-relaxed">羅東林業園區散步、平地獨立湯屋徹底放鬆。</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-onsen-border/70 flex items-center gap-1.5 text-xs text-forest font-medium">
+            <i data-lucide="bed-double" class="w-3.5 h-3.5 text-amberwarm"></i>
+            <span>煙波大飯店 宜蘭館</span>
+          </div>
+        </a>
+
+        <!-- Day 4 Card -->
+        <a href="#day4" class="group bg-white rounded-2xl p-4 border border-onsen-border soft-card hover:border-forest transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-forest-soft text-forest">Day 4</span>
+              <span class="text-xs text-stone-500 font-medium">12/22（二）</span>
+            </div>
+            <h3 class="font-serif font-bold text-forest-dark group-hover:text-amberwarm transition-colors mb-1.5">深入太平山觀星</h3>
+            <p class="text-sm text-stone-600 leading-relaxed">中間站休息、見晴懷古步道、高山雲海觀星。</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-onsen-border/70 flex items-center gap-1.5 text-xs text-forest font-medium">
+            <i data-lucide="bed-double" class="w-3.5 h-3.5 text-amberwarm"></i>
+            <span>太平山 翠峰山屋</span>
+          </div>
+        </a>
+
+        <!-- Day 5 Card -->
+        <a href="#day5" class="group bg-white rounded-2xl p-4 border border-onsen-border soft-card hover:border-forest transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amberwarm-soft text-amberwarm-dark">Day 5・泡湯日</span>
+              <span class="text-xs text-stone-500 font-medium">12/23（三）</span>
+            </div>
+            <h3 class="font-serif font-bold text-forest-dark group-hover:text-amberwarm transition-colors mb-1.5">翠峰湖與鳩之澤</h3>
+            <p class="text-sm text-stone-600 leading-relaxed">翠峰湖晨景、搭蹦蹦車、鳩之澤泡湯煮蛋返家。</p>
+          </div>
+          <div class="mt-3 pt-2.5 border-t border-onsen-border/70 flex items-center gap-1.5 text-xs text-forest font-medium">
+            <i data-lucide="home" class="w-3.5 h-3.5 text-amberwarm"></i>
+            <span>平安賦歸新竹</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== DAY 1 ==================== -->
+    <section id="day1" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-2 pb-3 border-b-2 border-forest/20">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-forest text-white mb-2">DAY 1 ｜ 12/19（六）</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">新竹暖身・輕鬆入住</h2>
+        </div>
+        <div class="flex items-center gap-1.5 text-sm font-medium text-amberwarm-dark bg-amberwarm-soft px-3.5 py-1.5 rounded-full">
+          <i data-lucide="bed-double" class="w-4 h-4"></i>
+          <span>宿：新竹煙波大飯店 湖濱館</span>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Spot 1-1 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 15:00
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">新竹煙波大飯店 湖濱館</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=煙波大飯店新竹湖濱館" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">提前一晚入住湖濱館，免去隔天一早趕場的疲憊；館內設施完善、氛圍典雅，作為五天旅程的悠閒序幕。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">歐風典雅大廳與中庭花園最適合拍「出發第一張全家福」；傍晚柔和光線拍建築倒影很有度假感。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">辦理入住後先在房內泡杯熱茶午休片刻，養足精神再出門散步。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 1-2 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 16:00
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">青草湖環湖散步</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=新竹青草湖映月橋" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">距離飯店僅約 3 分鐘車程，環湖步道平緩舒適，可悠閒欣賞映月橋與開闊湖光山色。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">站在映月橋上或湖畔木棧道，趁 16:30 左右的金色斜陽（Golden Hour）拍攝逆光湖面波光與全家溫馨合照。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">散步約 30–40 分鐘即可，傍晚湖邊微風涼爽，記得幫爸媽披件防風薄外套。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 1-3 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 17:30
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">館內晚餐（推薦醉月樓中餐廳）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=煙波大飯店新竹湖濱館醉月樓" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">中式港點與精緻合菜最合長輩胃口，入座即可輕鬆享用，免去自助餐反覆起身取餐的奔波。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">全家舉杯開飯的溫馨記錄照，餐廳暖色燈光最顯好氣色。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">餐後可輕鬆體驗館內三溫暖或提早回房休息，迎接明天的感恩聚會。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== DAY 2 ==================== -->
+    <section id="day2" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-2 pb-3 border-b-2 border-forest/20">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-forest text-white mb-2">DAY 2 ｜ 12/20（日）</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">年終感恩聚會 → 14:00 前進宜蘭</h2>
+        </div>
+        <div class="flex items-center gap-1.5 text-sm font-medium text-amberwarm-dark bg-amberwarm-soft px-3.5 py-1.5 rounded-full">
+          <i data-lucide="bed-double" class="w-4 h-4"></i>
+          <span>宿：煙波大飯店 宜蘭館</span>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Spot 2-1 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 09:00–13:30
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">明湖會所「六大組年終感恩聚會」</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=新竹明湖會所" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">湖濱館就在明湖路旁，車程極短，能從容參加溫馨的年終感恩聚會，與老朋友敘舊用餐。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">捕捉聚會大合照，以及爸媽與老朋友談笑互動的自然抓拍，留下珍貴情誼。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">早上吃完飯店早餐後先辦理退房並將行李上車，聚會結束即可於 14:00 輕鬆出發。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 2-2 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 14:00 出發 → 16:30 入住
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">煙波大飯店 宜蘭館</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=煙波大飯店宜蘭館" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">走國道三號接國道五號（雪隧），週日下午南下順暢（約 2–2.5 小時）。附地下平面停車場與電梯，晚上還有「暗黑派派」螢光派對。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">飯店以「泡泡」為主題，一樓大廳與頂樓網美打卡區光影感十足；晚上螢光派對可拍趣味互動照。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">辦理入住務必出示<strong class="text-amberwarm-dark">實體或電子旅券</strong>核銷！抵達後先讓爸媽回房午休喝茶，消除車程疲勞。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 2-3 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 18:00
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">宜蘭晚餐（館內火鍋／宜蘭市區老字號台菜）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=宜蘭渡小月餐廳" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">想最省力可直接於煙波館內享用熱騰騰火鍋；或開車約 10 分鐘至宜蘭市區品嚐老字號台菜（如渡小月、駿懷舊餐廳）。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">懷舊復古餐廳佈景或精緻國宴料理桌菜特寫，為抵達宜蘭的第一晚留下美味記憶。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== DAY 3 ==================== -->
+    <section id="day3" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-2 pb-3 border-b-2 border-forest/20">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-amberwarm text-white mb-2">DAY 3 ｜ 12/21（一）</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">宜蘭慢遊＋平地美人湯日</h2>
+        </div>
+        <div class="flex items-center gap-1.5 text-sm font-medium text-amberwarm-dark bg-amberwarm-soft px-3.5 py-1.5 rounded-full">
+          <i data-lucide="bed-double" class="w-4 h-4"></i>
+          <span>宿：煙波大飯店 宜蘭館</span>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Spot 3-1 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 08:30–10:00
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">煙波宜蘭館早午餐</h3>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">評價極高的豐盛早午餐一路供應至 13:30，這天完全不用趕早起，讓爸媽睡到自然醒再慢慢享用。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">豐富早午餐餐桌與窗邊自然光人像，輕鬆拍出悠閒渡假感。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 3-2 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 10:30–12:00（12:15 羅東午餐）
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">羅東林業文化園區 &amp; 羅東在地午餐</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=羅東林業文化園區" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">昔日太平山伐木運下山的終點站，剛好為隔天上山暖身！全區平緩無階梯，有老蒸汽火車頭、日式木屋與貯木池。中午就近品嚐林場肉羹、義豐蔥油派或合菜。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">老火車頭與鐵軌延伸線是絕佳構圖點；貯木池木棧道可拍出水中倒影與日式屋舍，上午順光色彩最清透。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">步道非常平坦好走，沿途綠蔭濃密且設有多處長椅，可隨時坐下來歇腳聊天。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 3-3: 互動泡湯方案切換 Tab -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-amberwarm/40 soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="waves" class="w-4 h-4"></i> 14:15–16:15 ｜ 本日重頭戲
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">宜蘭平地美人湯泡湯（二選一方案）</h3>
+            </div>
+          </div>
+
+          <!-- Tab 按鈕 -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-1.5 bg-onsen-muted rounded-2xl mb-5" role="tablist">
+            <button type="button" id="tab-plan-a" onclick="switchSpaTab('a')" role="tab" aria-selected="true" class="spa-tab-btn px-4 py-3 rounded-xl text-sm sm:text-base font-bold transition-all bg-forest text-white shadow-sm flex items-center justify-center gap-2">
+              <i data-lucide="star" class="w-4 h-4 text-amberwarm-light"></i>
+              方案 A（經典首選）：礁溪獨立湯屋
+            </button>
+            <button type="button" id="tab-plan-b" onclick="switchSpaTab('b')" role="tab" aria-selected="false" class="spa-tab-btn px-4 py-3 rounded-xl text-sm sm:text-base font-bold transition-all text-forest hover:bg-white/70 flex items-center justify-center gap-2">
+              <i data-lucide="cloud-rain" class="w-4 h-4"></i>
+              方案 B（清幽／雨天）：員山威斯汀
+            </button>
+          </div>
+
+          <!-- 方案 A 內容 -->
+          <div id="panel-plan-a" class="space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 bg-amberwarm-soft/50 px-4 py-3 rounded-2xl border border-amberwarm/20">
+              <p class="text-sm font-bold text-forest-dark">推薦飯店：山形閣 / 捷絲旅礁溪館 / 礁溪寒沐 / 長榮鳳凰 ＋ 礁溪溫泉公園</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=礁溪溫泉公園" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-forest bg-white px-3 py-1.5 rounded-lg border border-forest/20 hover:bg-forest hover:text-white transition-colors">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> 導航礁溪溫泉
+              </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+              <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+                <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 方案特色
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">無色無味碳酸氫鈉美人湯！預訂 2 間獨立湯屋（爸媽一間、兄弟一間，約 90 分鐘），防滑與水溫控制對長輩最安心。</p>
+              </div>
+              <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+                <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                  <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">礁溪溫泉公園的日式木造建築與裊裊溫泉白煙極具氛圍感，很適合散步留影。</p>
+              </div>
+              <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+                <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                  <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">建議提前致電預約週一湯屋時段；泡湯每 10–15 分鐘起身休息並補充溫開水。</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 方案 B 內容 -->
+          <div id="panel-plan-b" class="hidden space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 bg-forest-soft/60 px-4 py-3 rounded-2xl border border-forest/20">
+              <p class="text-sm font-bold text-forest-dark">員山 宜蘭力麗威斯汀獨立湯屋 ＋ 順遊金車噶瑪蘭酒廠或望龍埤</p>
+              <a href="https://www.google.com/maps/search/?api=1&query=宜蘭力麗威斯汀度假酒店" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-forest bg-white px-3 py-1.5 rounded-lg border border-forest/20 hover:bg-forest hover:text-white transition-colors">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> 導航力麗威斯汀
+              </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+              <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+                <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                  <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 方案特色
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">日式禪風庭園幽靜人少；望龍埤環湖步道僅 20 分鐘且極平緩，若遇雨天則改去金車噶瑪蘭酒廠吹暖氣喝熱咖啡最棒。</p>
+              </div>
+              <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+                <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                  <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">望龍埤九曲橋倒映碧綠湖水，由橋頭低角度拍攝人物與山水層次超美；威斯汀日式庭園造景也相當雅致。</p>
+              </div>
+              <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+                <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                  <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+                </h4>
+                <p class="text-sm leading-relaxed text-stone-700">員山人潮比礁溪少、停車輕鬆；泡湯同樣建議提前致電預約，並注意補水與起身放慢動作。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 3-4 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 16:45–18:00
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">採買上山物資 &amp; 晚餐 → 回煙波整理過夜包</h3>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 行程重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">順路採買伴手禮（奶凍捲）、明天上山吃的零食、茶包、暈車藥與暖暖包；晚上享用熱騰騰的礁溪甕窯雞或合菜。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">睡前打包<strong class="text-forest-dark">「12/22 輕便過夜包」</strong>（僅裝一晚衣物、牙刷牙膏、大浴巾、小手電筒），大件行李明天直接留車上，上山最輕鬆！</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== DAY 4 ==================== -->
+    <section id="day4" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-2 pb-3 border-b-2 border-forest/20">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-forest text-white mb-2">DAY 4 ｜ 12/22（二）</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">深入太平山 → 見晴步道 → 翠峰山屋觀星</h2>
+        </div>
+        <div class="flex items-center gap-1.5 text-sm font-medium text-amberwarm-dark bg-amberwarm-soft px-3.5 py-1.5 rounded-full">
+          <i data-lucide="bed-double" class="w-4 h-4"></i>
+          <span>宿：太平山 翠峰山屋</span>
+        </div>
+      </div>
+
+      <!-- 重要橫幅提醒 -->
+      <div class="rounded-2xl bg-amberwarm-soft border-2 border-amberwarm/40 p-4 flex items-start gap-3">
+        <span class="w-9 h-9 rounded-xl bg-amberwarm text-white flex items-center justify-center shrink-0 mt-0.5">
+          <i data-lucide="alert-circle" class="w-5 h-5"></i>
+        </span>
+        <div>
+          <h3 class="font-bold text-amberwarm-dark text-base mb-0.5">重要行程提醒：避開蹦蹦車保養日</h3>
+          <p class="text-sm text-stone-700 leading-relaxed">12/22（二）為每月第四個週二「蹦蹦車固定保養停駛日」，因此我們已貼心將蹦蹦車改排在明天 <strong>12/23（三）下山時搭乘</strong>，完全不撲空！</p>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Spot 4-1 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 08:00 出發 → 09:40 售票口
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">太平山國家森林遊樂區 售票口</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=太平山國家森林遊樂區售票口" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 動線特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">退房後走台 7 線接台 7 甲線進入山區，沿途蘭陽溪谷風光漸次展開，正式進入海拔 2,000 公尺的森林世界。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">員山／大同務必<strong class="text-amberwarm-dark">加滿油</strong>（山上無加油站）；出示爸媽身分證享 65 歲以上 <strong>$10 敬老票</strong>；先在售票口上廁所再開始爬坡。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 4-2 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 10:30
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">中間服務站（遊客中心）中繼休息</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=太平山中間服務站" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">半山腰最佳中繼站，設有室內生態展館、早期伐木蒸汽集材機，以及一條僅 110 公尺的平坦柳杉小徑。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">與復古蒸汽集材機合影，背景是高聳筆直的柳杉林，很有歷史感。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">停留約 20 分鐘讓爸媽下車伸展、喝口熱水、上廁所，能大幅降低山路彎道的暈車感。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 4-3 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 11:10
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">見晴懷古步道（全球最美小徑）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=見晴懷古步道" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">曾入選全球最美小徑的舊運材鐵道步道，完整保留佈滿青苔的舊鐵軌、架空木橋與吊橋，路面平緩好走。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">經典「青苔舊鐵軌延伸構圖」必拍！上午起霧前可遠眺蘭陽平原與聖稜線，遇薄霧則自帶仙氣，幫爸媽在木棧道與吊橋前拍自然漫步照。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒（兄弟接駁法）
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700"><strong class="text-forest-dark">兄弟分工省力法！</strong>先在見晴停車場讓爸媽上廁所 → 開車到步道口黃線區放爸媽與一人下車慢逛 → 另一人停好車再步行會合，直接省下 2.6 公里步行！</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 4-4 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 12:30
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">太平山莊餐廳 中式合菜午餐</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=太平山莊餐廳" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">在高山濕冷的天氣裡，享用熱騰騰的中式合菜配熱湯最暖胃（午餐供應至 13:30）。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 重要付款提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700"><strong class="text-amberwarm-dark">翠峰山屋現場僅收現金！</strong>若訂房尾款打算刷卡，請務必先在<strong>太平山莊服務站櫃台刷卡結清</strong>，再前往翠峰山屋。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 4-5 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 14:00 出發 → 15:00 入住
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">翠峰景觀道路 → 翠峰山屋 &amp; 高山觀星</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=太平山翠峰山屋" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">全台數一數二的高山生態山屋（含一泊二食），傍晚賞雲海夕陽，入夜後抬頭就是無光害的滿天星斗。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">傍晚在山屋觀景平台拍夕陽餘暉與雲海翻騰；入夜若天氣晴朗，手機開啟夜間模式（靠欄杆或上腳架固定）即可拍出壯麗星空。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">趁 16:00 起大霧前抵達；<strong class="text-amberwarm-dark">22:00 準時斷電斷熱水</strong>，請安排爸媽在 <strong>21:00 前洗完澡</strong>；夜間低溫近 0–5°C，務必穿暖並備妥小手電筒。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== DAY 5 ==================== -->
+    <section id="day5" class="scroll-mt-24 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-2 pb-3 border-b-2 border-forest/20">
+        <div>
+          <span class="inline-block text-xs font-bold tracking-wider uppercase px-3 py-1 rounded-full bg-amberwarm text-white mb-2">DAY 5 ｜ 12/23（三）</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">翠峰湖晨景 → 蹦蹦車 → 鳩之澤泡湯 → 賦歸新竹</h2>
+        </div>
+        <div class="flex items-center gap-1.5 text-sm font-medium text-forest bg-forest-soft px-3.5 py-1.5 rounded-full">
+          <i data-lucide="home" class="w-4 h-4"></i>
+          <span>約 18:00–18:30 平安返抵新竹</span>
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Spot 5-1 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 08:15–09:15（09:30 返回山屋退房）
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">翠峰湖（台灣最大高山湖泊）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=翠峰湖東口停車場" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">清晨薄霧繚繞、湖面如鏡，是整趟旅程最夢幻的高山秘境，空氣清冽舒心。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">清晨 8–9 點是捕捉「靜謐湖面倒影」與「晨霧飄散」的黃金時段！在東口觀湖平台以湖泊與山巒為背景，拍下最具紀念價值的全家福。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒（最省力玩法）
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">車停<strong>東口停車場</strong>，走約 <strong>10 分鐘平坦木棧道</strong>即可抵達觀湖平台，完全不需走 2 小時環山步道！09:30 返回山屋退房（10:00 前）。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 5-2 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 10:30–11:45
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">太平山蹦蹦車（週三正常營運）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=太平山蹦蹦車站" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">搭乘復古開放式小火車穿梭山林（目前局部行駛 1 公里折返），聽見「蹦蹦」聲響重溫林業懷舊風情。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">在車站月台與黃色復古車頭合照；行進間挑選中間車廂（避開油煙），用廣角拍攝彎道上的整列火車與翠綠山谷。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">從服務站至車站約 200 多階樓梯，由兄弟一人先上去買票，另一人陪爸媽分段慢慢走；車廂無窗風大，務必戴好毛帽與圍巾。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 5-3 -->
+        <article class="bg-white rounded-3xl p-5 sm:p-6 border border-onsen-border soft-card">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-flex items-center gap-1 text-sm font-bold text-amberwarm-dark mb-1">
+                <i data-lucide="clock" class="w-4 h-4"></i> 13:00–15:30
+              </span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-forest-dark">鳩之澤溫泉（午餐＋煮蛋＋獨立湯屋）</h3>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=鳩之澤溫泉" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-forest-soft text-forest hover:bg-forest hover:text-white text-sm font-medium transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> Google Maps 導航
+            </a>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="rounded-2xl bg-onsen p-4 border border-onsen-border/60">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest mb-1.5 text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4 text-forest"></i> 景點特色
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">海拔 520 公尺森林溪谷中的淡藍色碳酸氫鈉美人湯！可享用熱鍋物／地熱料理，並體驗用竹籃在煮蛋槽煮溫泉蛋與玉米。</p>
+            </div>
+            <div class="rounded-2xl bg-amberwarm-soft/70 p-4 border border-amberwarm/20">
+              <h4 class="flex items-center gap-1.5 font-bold text-amberwarm-dark mb-1.5 text-sm">
+                <i data-lucide="camera" class="w-4 h-4 text-amberwarm"></i> 拍照重點
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700">煮蛋槽冒著滾滾白色地熱蒸氣，拍爸媽提著竹籃煮蛋的笑容超有生活感與故事性；周邊吊橋與溪谷也很適合留影。</p>
+            </div>
+            <div class="rounded-2xl bg-forest-soft/70 p-4 border border-forest/15">
+              <h4 class="flex items-center gap-1.5 font-bold text-forest-dark mb-1.5 text-sm">
+                <i data-lucide="heart" class="w-4 h-4 text-forest"></i> 長輩貼心提醒
+              </h4>
+              <p class="text-sm leading-relaxed text-stone-700"><strong class="text-amberwarm-dark">週三露天 SPA 池清潔不開放，但獨立湯屋照常營業！</strong>租用 2 間獨立湯屋（50 分鐘）隱密保暖最安全；園區不提供瓶裝水，記得自備水瓶。</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Spot 5-4 -->
+        <article class="bg-gradient-to-r from-forest-soft to-amberwarm-soft/60 rounded-3xl p-5 sm:p-6 border border-forest/15">
+          <div class="flex items-center gap-3">
+            <span class="w-11 h-11 rounded-2xl bg-forest text-white flex items-center justify-center shrink-0">
+              <i data-lucide="car" class="w-5 h-5"></i>
+            </span>
+            <div>
+              <span class="text-sm font-bold text-amberwarm-dark">15:30 啟程賦歸新竹</span>
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-forest-dark">平安返家・滿載溫暖回憶</h3>
+              <p class="text-sm text-stone-700 mt-0.5">趁天黑前下山，經台 7 線接國道五號、國道三號，週三下午北上雪隧車流順暢，預計約 <strong>18:00–18:30</strong> 平安返抵新竹。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 互動式行前清單 ==================== -->
+    <section id="checklist" class="scroll-mt-24">
+      <div class="bg-white rounded-3xl p-5 sm:p-8 border border-onsen-border soft-card">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <div class="flex items-center gap-3">
+            <span class="w-11 h-11 rounded-2xl bg-amberwarm text-white flex items-center justify-center shadow-sm">
+              <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+            </span>
+            <div>
+              <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-dark">互動式行前準備清單</h2>
+              <p class="text-sm text-stone-600">勾選後會自動儲存在你的手機或電腦中，隨時回來確認</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <span id="checklist-progress-text" class="text-sm font-bold text-forest bg-forest-soft px-3.5 py-1.5 rounded-full">已完成 0 / 12</span>
+            <button type="button" onclick="resetChecklist()" class="text-xs font-medium text-stone-500 hover:text-amberwarm-dark underline underline-offset-2 transition-colors">
+              全部重設
+            </button>
+          </div>
+        </div>
+
+        <!-- 進度條 -->
+        <div class="w-full h-2.5 bg-onsen-muted rounded-full overflow-hidden mb-7">
+          <div id="checklist-progress-bar" class="h-full bg-gradient-to-r from-forest to-amberwarm transition-all duration-300" style="width: 0%;"></div>
+        </div>
+
+        <!-- 清單分類 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- 分類 1 -->
+          <div class="rounded-2xl bg-onsen p-5 border border-onsen-border/70">
+            <h3 class="font-serif font-bold text-forest-dark text-lg mb-3.5 flex items-center gap-2">
+              <i data-lucide="ticket" class="w-5 h-5 text-amberwarm"></i> 證件與票券
+            </h3>
+            <ul class="space-y-3">
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-1" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">煙波大飯店宜蘭館<strong>實體或電子旅券</strong>（入住核銷必備）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-2" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">爸媽<strong>國民身分證</strong>（65 歲以上太平山 $10 敬老票）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-3" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">健保卡、駕照與訂房確認截圖（翠峰山屋／煙波）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-4" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">提前致電預約 12/21（一）宜蘭／礁溪獨立湯屋</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 分類 2 -->
+          <div class="rounded-2xl bg-onsen p-5 border border-onsen-border/70">
+            <h3 class="font-serif font-bold text-forest-dark text-lg mb-3.5 flex items-center gap-2">
+              <i data-lucide="snowflake" class="w-5 h-5 text-amberwarm"></i> 翠峰山屋保暖與必備
+            </h3>
+            <ul class="space-y-3">
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-5" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>0–5°C 防寒裝備</strong>：防風羽絨衣、毛帽、圍巾、手套、厚襪</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-6" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>大浴巾與牙刷牙膏</strong>（環保山屋僅提供小毛巾）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-7" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>小手電筒</strong>（22:00 斷電後方便長輩半夜如廁）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-8" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">輕便過夜包（12/22 上山用）與止滑好走的健行鞋</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 分類 3 -->
+          <div class="rounded-2xl bg-onsen p-5 border border-onsen-border/70">
+            <h3 class="font-serif font-bold text-forest-dark text-lg mb-3.5 flex items-center gap-2">
+              <i data-lucide="heart-pulse" class="w-5 h-5 text-amberwarm"></i> 車程與健康
+            </h3>
+            <ul class="space-y-3">
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-9" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>個人常備藥與暈車藥</strong>（上山彎道前預備）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-10" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>保溫水瓶</strong>（鳩之澤不提供瓶裝水，泡湯補水必備）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-11" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700"><strong>足夠現金</strong>（翠峰山屋現場不收信用卡）</span>
+                </label>
+              </li>
+              <li class="checklist-item">
+                <label class="flex items-start gap-3 cursor-pointer select-none">
+                  <input type="checkbox" data-id="item-12" class="mt-1 w-5 h-5 rounded accent-forest cursor-pointer shrink-0" />
+                  <span class="text-sm leading-relaxed text-stone-700">暖暖包、雨傘／輕便雨衣、手機行動電源</span>
+                </label>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="bg-forest-dark text-white/90 mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 text-center space-y-3">
+      <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/10 text-amberwarm-light mb-1">
+        <i data-lucide="heart" class="w-5 h-5"></i>
+      </div>
+      <p class="font-serif text-lg sm:text-xl font-bold tracking-wide text-white">
+        「願這趟山林與溫泉之旅，成為我們家 2026 歲末最溫暖的回憶。」
+      </p>
+      <p class="text-xs sm:text-sm text-white/65">
+        2026/12/19 — 12/23 ｜ 新竹・宜蘭・太平山五天四夜家族慢遊
+      </p>
+    </div>
+  </footer>
+
+  <!-- 回到頂部按鈕 -->
+  <button type="button" id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="回到頂部" class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-forest text-white shadow-lg hover:bg-forest-dark transition-all opacity-0 pointer-events-none flex items-center justify-center">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- 輕量提示 Toast -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-forest-dark text-white text-sm font-medium shadow-xl opacity-0 pointer-events-none transition-opacity duration-300">
+    已重設所有清單項目
+  </div>
+
+  <script>
+    // 初始化 Lucide 圖示
+    lucide.createIcons();
+
+    // ================= 1. 字體大小切換（長輩友善） =================
+    function setFontSize(size) {
+      const html = document.documentElement;
+      html.classList.remove('font-lg', 'font-xl');
+      if (size === 'lg') html.classList.add('font-lg');
+      if (size === 'xl') html.classList.add('font-xl');
+
+      // 更新按鈕樣式
+      document.querySelectorAll('.font-btn').forEach(btn => {
+        btn.classList.remove('bg-forest', 'text-white');
+        btn.classList.add('text-forest', 'hover:bg-white/70');
+      });
+      const activeBtn = document.getElementById(`btn-font-${size}`);
+      if (activeBtn) {
+        activeBtn.classList.add('bg-forest', 'text-white');
+        activeBtn.classList.remove('text-forest', 'hover:bg-white/70');
+      }
+
+      try {
+        localStorage.setItem('family_trip_font_size', size);
+      } catch (e) {}
+    }
+
+    // 載入已儲存的字體大小
+    try {
+      const savedFont = localStorage.getItem('family_trip_font_size');
+      if (savedFont) setFontSize(savedFont);
+    } catch (e) {}
+
+    // ================= 2. Day 3 泡湯方案切換 =================
+    function switchSpaTab(plan) {
+      const panelA = document.getElementById('panel-plan-a');
+      const panelB = document.getElementById('panel-plan-b');
+      const tabA = document.getElementById('tab-plan-a');
+      const tabB = document.getElementById('tab-plan-b');
+
+      if (plan === 'a') {
+        panelA.classList.remove('hidden');
+        panelB.classList.add('hidden');
+        tabA.classList.add('bg-forest', 'text-white', 'shadow-sm');
+        tabA.classList.remove('text-forest', 'hover:bg-white/70');
+        tabA.setAttribute('aria-selected', 'true');
+
+        tabB.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+        tabB.classList.add('text-forest', 'hover:bg-white/70');
+        tabB.setAttribute('aria-selected', 'false');
+      } else {
+        panelB.classList.remove('hidden');
+        panelA.classList.add('hidden');
+        tabB.classList.add('bg-forest', 'text-white', 'shadow-sm');
+        tabB.classList.remove('text-forest', 'hover:bg-white/70');
+        tabB.setAttribute('aria-selected', 'true');
+
+        tabA.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+        tabA.classList.add('text-forest', 'hover:bg-white/70');
+        tabA.setAttribute('aria-selected', 'false');
+      }
+    }
+
+    // ================= 3. 互動式行前清單（localStorage） =================
+    const CHECKLIST_KEY = 'family_trip_2026_checklist';
+    const checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+
+    function loadChecklist() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '{}');
+        checkboxes.forEach(cb => {
+          const id = cb.getAttribute('data-id');
+          cb.checked = Boolean(saved[id]);
+        });
+      } catch (e) {}
+      updateProgress();
+    }
+
+    function saveChecklist() {
+      const state = {};
+      checkboxes.forEach(cb => {
+        state[cb.getAttribute('data-id')] = cb.checked;
+      });
+      try {
+        localStorage.setItem(CHECKLIST_KEY, JSON.stringify(state));
+      } catch (e) {}
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const total = checkboxes.length;
+      const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
+      const percent = total > 0 ? Math.round((checkedCount / total) * 100) : 0;
+
+      document.getElementById('checklist-progress-text').textContent = `已完成 ${checkedCount} / ${total}`;
+      document.getElementById('checklist-progress-bar').style.width = `${percent}%`;
+    }
+
+    function resetChecklist() {
+      checkboxes.forEach(cb => (cb.checked = false));
+      saveChecklist();
+      showToast('已重設所有清單項目');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('opacity-0');
+      toast.classList.add('opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0');
+      }, 2200);
+    }
+
+    checkboxes.forEach(cb => cb.addEventListener('change', saveChecklist));
+    loadChecklist();
+
+    // ================= 4. 導覽列高亮與回到頂部按鈕 =================
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const backToTopBtn = document.getElementById('back-to-top');
+
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            navLinks.forEach(link => {
+              link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: '-25% 0px -65% 0px' }
+    );
+
+    sections.forEach(sec => observer.observe(sec));
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+      } else {
+        backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+      }
+    });
+  </script>
+</body>
+</html>
